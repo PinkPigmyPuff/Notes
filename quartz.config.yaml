@@ -12,6 +12,7 @@ configuration:
     - private
     - templates
     - .obsidian
+    - "Templates"
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
@@ -55,7 +56,7 @@ plugins:
   - source: "@quartz-community/created-modified-date"
     enabled: true
     options:
-      defaultDateType: modified
+      defaultDateType: created
       priority:
         - frontmatter
         - git
@@ -175,6 +176,8 @@ plugins:
       priority: 10
   - source: "@quartz-community/content-meta"
     enabled: true
+    options:
+      showReadingTime: false
     layout:
       position: beforeBody
       priority: 20

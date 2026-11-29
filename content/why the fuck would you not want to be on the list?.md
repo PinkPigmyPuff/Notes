@@ -1,3 +1,7 @@
+---
+created: 2026-11-27
+modified:
+---
 "The list". AKA, domestic terrorists. Which, according to our government, includes "anti-Americanism, anti-capitalism, and anti-Christianity" values. AKA, potentially anyone expressing views the administration dislikes. 
 
 In short; on September 25, 2025, President Trump signed a memorandum ([NSPM-7](https://www.whitehouse.gov/presidential-actions/2025/09/countering-domestic-terrorism-and-organized-political-violence/)), telling federal law enforcement to investigate individuals and organizations who contribute to "political violence", which could be anything from protesting ICE to being pro-palestine to being a democratic-socialist to being against the current administration. In other words, exercising your first amendment rights. I'd recommend [this article](https://www.brennancenter.org/our-work/research-reports/ice-wants-go-after-dissenters-well-immigrants) for some more information. 
@@ -21,6 +25,3 @@ Sources:
 - https://www.whitehouse.gov/presidential-actions/2025/09/countering-domestic-terrorism-and-organized-political-violence/
 - https://www.brennancenter.org/our-work/research-reports/ice-wants-go-after-dissenters-well-immigrants
 - https://www.aclu.org/news/national-security/how-nspm-7-seeks-to-use-domestic-terrorism-to-target-nonprofits-and-activists
-
-Testing
-[[one two three]]
