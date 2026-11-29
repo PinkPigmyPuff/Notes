@@ -16,9 +16,9 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
-      code: IBM Plex Mono
+      header:  Josefin Sans 
+      body: Open Sans
+      code: Google Sans Code
     colors:
       lightMode:
         light: "#faf8f8"
@@ -31,15 +31,15 @@ configuration:
         highlight: rgba(143, 159, 169, 0.15)
         textHighlight: "#fff23688"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#646464"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
+        light: "#000000" #page background 
+        lightgray: "#6C25A5" #borders      . 6C25A5
+        gray: "#FFF7A8" #graph links, heavier borders ()
+        darkgray: "#FDF7CD" #body text
+        dark: "#FDF7CD" #header and text icons
+        secondary: "#E92741" #link color, current graph node
+        tertiary: "#B10920" #hover states and visited graph nodes
+        highlight: "rgba(143, 159, 169, 0.15)" #nternal link background, highlighted text
+        textHighlight: "#3B046D" #markdown highlighted text bakground
   links:
     markdownLinkResolution: shortest
   contentIndex:
@@ -47,7 +47,7 @@ configuration:
     enableRSS: true
 plugins:
   - source: "@quartz-themes/core"
-    enabled: true
+    enabled: false
     options:
       theme: Blackbird
       mode: both
