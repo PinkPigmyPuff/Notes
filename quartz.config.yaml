@@ -5,7 +5,8 @@ configuration:
   enableSPA: true
   enablePopovers: true
   analytics:
-    provider: GoatCounter
+    provider: goatcounter
+    websiteId: theonotes
   locale: en-US
   baseUrl: notes.theoborys.workers.dev
   ignorePatterns:
