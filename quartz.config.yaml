@@ -44,9 +44,10 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: Minimal
+      theme: Blackbird
       mode: both
       styleSettings: ./style-settings.json
+    order: 5
   - source: github:quartz-community/created-modified-date
     enabled: true
     options:
