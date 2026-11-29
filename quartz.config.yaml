@@ -37,9 +37,9 @@ configuration:
         darkgray: "#FDF7CD" #body text
         dark: "#FDF7CD" #header and text icons
         secondary: "#E92741" #link color, current graph node
-        tertiary: "#B10920" #hover states and visited graph nodes
+        tertiary: "#c4b7fc" #hover states and visited graph nodes
         highlight: "rgba(143, 159, 169, 0.15)" #nternal link background, highlighted text
-        textHighlight: "#3B046D" #markdown highlighted text bakground
+        textHighlight: "#a79cd6" #markdown highlighted text bakground
   links:
     markdownLinkResolution: shortest
   contentIndex:

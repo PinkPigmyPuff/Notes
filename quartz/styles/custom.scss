@@ -1,3 +1,9 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+
+// Explorer: don't use the tertiary color for the current note
+.explorer .explorer-content ul li > a.active {
+  color: var(--dark);
+}
