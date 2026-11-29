@@ -5,7 +5,7 @@ configuration:
   enableSPA: true
   enablePopovers: true
   analytics:
-    provider: plausible
+    provider: GoatCounter
   locale: en-US
   baseUrl: notes.theoborys.workers.dev
   ignorePatterns:
