@@ -1,7 +1,11 @@
 ---
 created: 2026-11-28
 modified:
+draft:
 ---
+draft: true
+
+
 Today, I spent quite a bit of time formatting this website. Since I know basically nothing about website formatting or css or html , that meant just changing the fonts and the colors that things display in. If you're on dark mode, you're probably seeing the result of that -- a black background, white text, and red and purple highlights (unless I changed something since writing this, which is quite likely).
 
 To pick colors, I used [this website](https://paletton.com/#uid=65y0Z0kqEuJfXLimYC+unnnIUke), which lets you build a color palette. I found it pretty useful to be able to choose a set of colors at once, instead of choosing them one at a time as I've done in the past. I guess that with a palette designer you can choose complementary colors that are spaced a set distance apart on the color wheel, include opposite colors, having matching hue patterns, etc. Which is useful. But, not really that useful. 

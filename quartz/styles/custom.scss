@@ -7,3 +7,8 @@
 .explorer .explorer-content ul li > a.active {
   color: var(--dark);
 }
+
+// Remove horizontal line above footer
+.center > hr {
+  display: none;
+}

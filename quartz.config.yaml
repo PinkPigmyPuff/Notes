@@ -4,38 +4,41 @@ configuration:
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
+  prefetch: viewport
   analytics:
     provider: goatcounter
     websiteId: theonotes
   locale: en-US
   baseUrl: notes.theoborys.workers.dev
+  publishAssets: all
   ignorePatterns:
     - private
     - templates
     - .obsidian
     - "Templates"
+    - "Website Themes"
   theme:
-    fontOrigin: googleFonts
+    fontOrigin: selfHosted
     cdnCaching: true
     typography:
-      header:  Josefin Sans 
+      header: Josefin Sans
       body: Open Sans
       code: Google Sans Code
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#b8b8b8"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#000000" #page background 
+        lightgray: "#6C25A5" #borders
+        gray: "#FFF7A8" #graph links, heavier borders
+        darkgray: "#FDF7CD" #body text
+        dark: "#FDF7CD" #header and text icons
+        secondary: "#E92741" #link color, current graph node
+        tertiary: "#c4b7fc" #hover states and visited graph nodes
+        highlight: "rgba(143, 159, 169, 0.15)" #nternal link background, highlighted text
+        textHighlight: "#a79cd6" #markdown highlighted text bakground
       darkMode:
         light: "#000000" #page background 
-        lightgray: "#6C25A5" #borders      . 6C25A5
-        gray: "#FFF7A8" #graph links, heavier borders ()
+        lightgray: "#6C25A5" #borders
+        gray: "#FFF7A8" #graph links, heavier borders
         darkgray: "#FDF7CD" #body text
         dark: "#FDF7CD" #header and text icons
         secondary: "#E92741" #link color, current graph node
@@ -48,6 +51,7 @@ configuration:
     enableSiteMap: true
     enableRSS: true
 plugins:
+  
   - source: "@quartz-themes/core"
     enabled: false
     options:
@@ -182,6 +186,7 @@ plugins:
     layout:
       position: beforeBody
       priority: 20
+      condition: not-index
   - source: "@quartz-community/tag-list"
     enabled: false
     layout:
@@ -193,7 +198,7 @@ plugins:
       position: left
       priority: 10
   - source: "@quartz-community/darkmode"
-    enabled: true
+    enabled: false
     layout:
       position: left
       priority: 30
@@ -211,19 +216,18 @@ plugins:
       priority: 5
       condition: not-index
   - source: "@quartz-community/comments"
-    enabled: false
+    enabled: true
     options:
-      provider: giscus
+      provider: false
       options: {}
     layout:
       position: afterBody
       priority: 10
   - source: "@quartz-community/footer"
-    enabled: true
+    enabled: false
     options:
-      links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+      #message: "hello"
+      links: {}
   - source: "@quartz-community/recent-notes"
     enabled: false
   - source: "@quartz-community/spacer"
