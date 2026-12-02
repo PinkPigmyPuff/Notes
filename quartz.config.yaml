@@ -17,6 +17,7 @@ configuration:
     - .obsidian
     - "Templates"
     - "Website Themes"
+    - "Private"
   theme:
     fontOrigin: selfHosted
     cdnCaching: true
@@ -51,7 +52,7 @@ configuration:
     enableSiteMap: true
     enableRSS: true
 plugins:
-  
+
   - source: "@quartz-themes/core"
     enabled: false
     options:
@@ -218,8 +219,13 @@ plugins:
   - source: "@quartz-community/comments"
     enabled: true
     options:
-      provider: false
-      options: {}
+      provider: giscus
+      options:
+        repo: pinkpigmypuff/notes
+        repoId: R_kgDOS5GX5A
+        category: Announcements
+        categoryId: DIC_kwDOS5GX5M4DMcd4
+        lang: en
     layout:
       position: afterBody
       priority: 10
@@ -263,6 +269,10 @@ plugins:
       enableInteraction: true
       darkMode: auto
       exportPadding: 20
+    order: 50
+  - source: github:quartz-community/tui
+    enabled: false
+    options: {}
     order: 50
 layout:
   groups:
